@@ -78,6 +78,14 @@ const certificationsData = [
   },
   {
     id: 2,
+    title: "Cyber Security and Privacy by IIT Madras",
+    issuer: "IIT Madras",
+    platform: "NPTEL",
+    date: "2026",
+    link: "https://drive.google.com/file/d/1EH-o9aFHiU9m058UkecxacDdFSheXSwC/view?usp=sharing",
+  },
+  {
+    id: 3,
     title: "Become a Full-Stack Web Developer",
     issuer: "LinkedIn Learning",
     platform: "LinkedIn Learning",
@@ -85,7 +93,7 @@ const certificationsData = [
     link: "https://www.linkedin.com/learning/certificates/b2514e954d2c448bbbe47f49be8c5d4a9ff99afe56bc8e8cbfc889273363fa2f?trk=share_certificate",
   },
   {
-    id: 3,
+    id: 4,
     title: "Spring Boot, Spring Security & Application Finalization",
     issuer: "Board Infinity",
     platform: "Coursera",
@@ -93,7 +101,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/verify/PDQDGAKHH9WA",
   },
   {
-    id: 4,
+    id: 5,
     title: "Operating Systems - By Google",
     issuer: "Google",
     platform: "Coursera",
@@ -101,7 +109,7 @@ const certificationsData = [
     link: "https://coursera.org/share/80b45993ff6fb1566979712eff8fa827",
   },
   {
-    id: 5,
+    id: 6,
     title: "Programming in Python: A Hands-on Introduction",
     issuer: "Codio",
     platform: "Coursera",
@@ -109,7 +117,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/specialization/09QZMJL74YJY",
   },
   {
-    id: 6,
+    id: 7,
     title: "Deloitte Australia - Technology  Job Simulation",
     issuer: "Forage",
     platform: "Forage",
@@ -117,7 +125,7 @@ const certificationsData = [
     link: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/udmxiyHeqYQLkTPvf_9PBTqmSxAf6zZTseP_cKQEdYQB8nihWLz3D_1751560187287_completion_certificate.pdf",
   },
   {
-    id: 7,
+    id: 8,
     title: "Deloitte Australia - Cyber Job Simulation",
     issuer: "Forage",
     platform: "Forage",
@@ -125,7 +133,7 @@ const certificationsData = [
     link: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_cKQEdYQB8nihWLz3D_1751563758900_completion_certificate.pdf",
   },
   {
-    id: 8,
+    id: 9,
     title: "CyberPeace Foundation",
     issuer: "CyberPeace Foundation, google.org & Chandigarh University",
     platform: "CyberPeace Foundation",
@@ -133,7 +141,7 @@ const certificationsData = [
     link: "https://block.cyberpeace.org/v2/doc?id=e8136121cf777c98c82c2d6136b65f9e3e7f80e1e06e75cc20e5c7f758f8ba15",
   },
   {
-    id: 9,
+    id: 10,
     title: "5G Network Fundamentals",
     issuer: "Institut Mines-Télécom (IMT)",
     platform: "Coursera",
@@ -141,7 +149,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/verify/8KYB04RNNOJC",
   },
   {
-    id: 10,
+    id: 11,
     title: "Using Databases with Python",
     issuer: "University of Michigan",
     platform: "Coursera",
@@ -149,7 +157,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/verify/K3NKM7LUQKY4",
   },
   {
-    id: 11,
+    id: 12,
     title: "Python Data Analytics",
     issuer: "Meta",
     platform: "Meta",
@@ -157,7 +165,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/verify/MD3ZQJM2XMA1",
   },
   {
-    id: 12,
+    id: 13,
     title: "Python for Data Science, AI & Development",
     issuer: "IBM",
     platform: "Coursera",
@@ -165,7 +173,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/verify/LA5RA8FCQJOS",
   },
   {
-    id: 13,
+    id: 14,
     title: "Advanced Gen AI & Prompt Engineering",
     issuer: "Chandigarh University",
     platform: "Online Course by CU",
@@ -173,7 +181,7 @@ const certificationsData = [
     link: "https://drive.google.com/file/d/1u4FVkqXpY32v9nEVSAOwB_H5NzuCLS_m/view?usp=sharing",
   },
   {
-    id: 14,
+    id: 15,
     title: "Web Application Technologies and Django",
     issuer: "University of Michigan",
     platform: "Coursera",
@@ -181,7 +189,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/verify/L9A7TI8JUD21",
   },
   {
-    id: 15,
+    id: 16,
     title: "Figma",
     issuer: "LinkedIn Learning",
     platform: "LinkedIn Learning",
@@ -189,7 +197,7 @@ const certificationsData = [
     link: "https://www.linkedin.com/learning/certificates/e7d919a8a9b864a42f7050736cfdc8fc7c5be2df805507665c8351908b755684?trk=share_certificate",
   },
   {
-    id: 16,
+    id: 17,
     title: "Become a Programmer: Foundations",
     issuer: "LinkedIn Learning",
     platform: "LinkedIn Learning",
@@ -197,7 +205,7 @@ const certificationsData = [
     link: "https://www.linkedin.com/learning/certificates/56cc39077328357c504bbcf8e3dd3f3eac6e4e718eb3ae18e814f63273dd0d04?trk=share_certificate",
   },
   {
-    id: 17,
+    id: 18,
     title: "IoT Devices",
     issuer: "University of Illinois Urbana-Champaign",
     platform: "Coursera",
@@ -205,7 +213,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/verify/YE69IY5OWOZG",
   },
   {
-    id: 18,
+    id: 19,
     title: "Introduction to Software Engineering",
     issuer: "IBM",
     platform: "Coursera",
@@ -213,7 +221,7 @@ const certificationsData = [
     link: "https://coursera.org/share/dbe916eb9ba14926022815ebbbe59b62",
   },
   {
-    id: 19,
+    id: 20,
     title: "Development Methodologies Overview",
     issuer: "LearnQuest",
     platform: "Coursera",
@@ -221,7 +229,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/certificate/8JTZOW91SCNN",
   },
   {
-    id: 20,
+    id: 21,
     title: "Java Programming for Beginners",
     issuer: "IBM",
     platform: "Coursera",
@@ -229,7 +237,7 @@ const certificationsData = [
     link: "https://www.coursera.org/account/accomplishments/certificate/PPSPE8DGZX3R",
   },
   {
-    id: 21,
+    id: 22,
     title: "Object-Oriented Programming and Functions",
     issuer: "Packt",
     platform: "Coursera",
@@ -313,7 +321,8 @@ export default function EducationSection() {
               {certificationsData.map((cert) => (
                 <a
                   href={cert.link}
-                  target="_blank" rel="noopener noreferrer"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="certification-card-item"
                   key={cert.id}
                   title={`View Certificate: ${cert.title}`}
