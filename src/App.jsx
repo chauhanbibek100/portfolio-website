@@ -14,25 +14,28 @@ import "./App.css";
 
 function App() {
   const [theme, setTheme] = useState(
-    () => localStorage.getItem('theme') || 'dark'
+    () => localStorage.getItem("theme") || "light",
   );
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
+    document.documentElement.setAttribute("data-theme", theme);
     // Remove solid background on document element so 3D background can show through
-    document.documentElement.style.background = 'transparent';
-    localStorage.setItem('theme', theme);
+    document.documentElement.style.background = "transparent";
+    localStorage.setItem("theme", theme);
   }, [theme]);
 
   const toggleTheme = () => {
-    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+    setTheme((prev) => (prev === "dark" ? "light" : "dark"));
   };
 
   return (
     <>
       <Background3D />
       <Header theme={theme} toggleTheme={toggleTheme} />
-      <main className="main-content" style={{ position: 'relative', zIndex: 10 }}>
+      <main
+        className="main-content"
+        style={{ position: "relative", zIndex: 10 }}
+      >
         <HeroSection />
         <AboutSection />
         <SkillsSection />
